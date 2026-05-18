@@ -1,0 +1,710 @@
+body {
+        background-color: black;
+    }
+h2{
+  background-color: black;      /* Fondo negro para que resalte el neón */
+  text-align: center;          /* Centra el texto */
+  padding: 40px 20px;          /* Espaciado del contenedor */
+  margin: 0;
+  font-family: 'Arial Black', sans-serif; /* Tipografía gruesa para el efecto */
+  display: flex;
+  flex-direction: column;      /* Pone un texto arriba del otro */
+  gap: 10px;                   /* Separación entre las dos líneas */
+}
+
+/* Efecto Neón Rosa para "bienvenido a capitan hamburguesa" */
+h2 {
+  color: #fff;
+  font-size: 28px;
+  text-transform: uppercase;   /* Todo en mayúsculas */
+  font-style: italic;          /* Estilo cursivo */
+  text-shadow: 
+    0 0 5px #fff,
+    0 0 10px #fff,
+    0 0 20px #ff0055,
+    0 0 30px #ff0055;
+}
+
+
+.navbar {
+    display: flex;            /* Activa el modo Flexbox */
+    justify-content: center;  /* Centra los elementos horizontalmente */
+    gap: 30px;                /* Crea una separación uniforme entre cada opción */
+    background-color: #000;   /* Fondo negro como en tu imagen */
+    padding: 20px;            /* Espaciado interno arriba y abajo */
+}
+
+.navbar a {
+    color: #ffffff;           /* Texto blanco por defecto */
+    text-decoration: none;    /* Quita el subrayado de los enlaces */
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    transition: color 0.3s;   /* Suaviza el cambio de color al pasar el mouse */
+}
+
+/* Efecto opcional: Cambiar a rosa al pasar el mouse (como el estilo neón de tu web) */
+.navbar a:hover {
+    color: #ff007f; 
+}    
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 20px; /* Espacio entre el botón y el carrito */
+  background-color: #000; /* Fondo negro para que resalte el neón */
+  padding: 10px;
+}
+
+/* --- ESTILO DEL BOTÓN "ORDER NOW" --- */
+.btn-order {
+  color: #fff;
+  text-decoration: none;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+  
+  /* Bordes redondeados y marco rosa */
+  border: 2px solid #ff0055;
+  border-radius: 20px;
+  padding: 8px 20px;
+  
+  /* Efecto de brillo neón rosa */
+  box-shadow: 0 0 10px #ff0055, inset 0 0 5px #ff0055;
+  transition: all 0.3s ease;
+}
+
+/* Efecto al pasar el mouse por el botón */
+.btn-order:hover {
+  background-color: #ff0055;
+  box-shadow: 0 0 20px #ff0055, 0 0 30px #ff0055;
+  cursor: pointer;
+}
+
+/* --- ESTILO DEL CARRITO DE COMPRAS --- */
+.cart-container {
+  position: relative; /* Necesario para posicionar el número rojo encima */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+}
+
+/* Icono del carrito (Emoji o Texto) */
+.cart-icon {
+  font-size: 24px;
+  /* Si usas un icono de texto o SVG verde, aquí aplicarías el brillo verde */
+  filter: drop-shadow(0 0 5px #00ff66); 
+}
+
+/* El círculo rojo con el número (Contador) */
+.cart-badge {
+  position: absolute;
+  top: -2px;   /* Lo mueve hacia arriba */
+  right: -2px; /* Lo mueve hacia la derecha */
+  background-color: #ff0055; /* Fondo rosa/rojo neón */
+  color: white;
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  font-weight: bold;
+  
+  /* Hace que sea un círculo perfecto */
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  
+  /* Centra el número dentro del círculo */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+  /* Brillo neón para el contador */
+  box-shadow: 0 0 8px #ff0055;
+}
+/* --- CONTENEDOR PRINCIPAL (HERO) --- */
+.hero-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 20px;
+  background-color: #000; /* Asegura el fondo negro */
+  font-family: 'Arial', sans-serif;
+  gap: 40px;
+}
+
+/* --- COLUMNA IZQUIERDA (TEXTOS) --- */
+.hero-content {
+  flex: 1;
+  max-width: 600px;
+}
+
+.hero-subtitle {
+  color: #fff;
+  font-size: 32px;
+  font-style: italic;
+  margin: 0;
+}
+
+/* El gran cartel OPEN 24/7 con neón rosa y verde */
+.hero-title {
+  font-size: 64px;
+  font-weight: 900;
+  margin: 10px 0;
+  color: #ff0055;
+  /* Brillo neón combinado */
+  text-shadow: 
+    0 0 10px #ff0055,
+    0 0 20px #ff0055;
+}
+
+/* Para simular que el "24/7" es verde como en la imagen */
+.hero-title::after {
+  content: " 24/7";
+  color: #00ff66;
+  text-shadow: 
+    0 0 10px #00ff66,
+    0 0 20px #00ff66;
+}
+
+.hero-tagline {
+  color: #fff;
+  font-size: 24px;
+  font-weight: bold;
+  margin: 15px 0;
+  line-height: 1.3;
+}
+
+.hero-description {
+  color: #a0a0a0; /* Gris suave para que no compita con el neón */
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+/* --- BOTONES --- */
+.hero-buttons {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.btn-primary {
+  background-color: #ff0055;
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 12px 30px;
+  border-radius: 25px;
+  box-shadow: 0 0 15px #ff0055;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.btn-primary:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px #ff0055;
+}
+
+.btn-secondary {
+  color: #ffcc00; /* Color amarillo/dorado */
+  text-decoration: none;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: color 0.2s;
+}
+
+.btn-secondary:hover {
+  color: #fff;
+}
+
+.play-icon {
+  border: 2px solid #ffcc00;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+}
+
+/* --- COLUMNA DERECHA (HAMBURGUESA) --- */
+.hero-image-container {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative; /* Para posicionar el aro de luz atrás */
+}
+
+/* El aro de luz neón detrás de la hamburguesa */
+.neon-circle-bg {
+  position: absolute;
+  width: 350px;
+  height: 350px;
+  border: 4px solid #ff0055;
+  border-radius: 50%;
+  box-shadow: 0 0 30px #ff0055, inset 0 0 20px #ff0055;
+  z-index: 1;
+}
+
+.hero-burger-img {
+  width: 100%;
+  max-width: 380px;
+  height: auto;
+  position: relative;
+  z-index: 2; /* Pone la hamburguesa por delante del aro de luz */
+  filter: drop-shadow(0 10px 20px rgba(0,0,0,0.7));
+}
+
+/* --- RESPONSIVO (Para celulares) --- */
+@media (max-width: 768px) {
+  .hero-section {
+    flex-direction: column; /* Pone la hamburguesa abajo de los textos en el celular */
+    text-align: center;
+    padding: 40px 20px;
+  }
+  .hero-buttons {
+    justify-content: center;
+  }
+  .neon-circle-bg {
+    width: 280px;
+    height: 280px;
+  }
+}
+/* Contenedor principal que envuelve todo el menú de categorías */
+.categories-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap; /* Si no entra en la pantalla, se acomoda abajo automáticamente */
+  gap: 25px;
+  padding: 40px 20px;
+  background-color: #000; /* Fondo negro absoluto */
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Estilo base para cada tarjeta de categoría */
+.category-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 110px;
+  height: 110px;
+  background-color: #0d0d0d; /* Un gris casi negro para dar profundidad */
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: 'Arial', sans-serif;
+  box-sizing: border-box;
+  padding: 10px;
+}
+
+/* Estilo del icono (Emoji) */
+.category-icon {
+  font-size: 32px;
+  margin-bottom: 8px;
+  transition: transform 0.3s ease;
+}
+
+/* Estilo del texto de abajo */
+.category-name {
+  color: #fff;
+  font-size: 14px;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+}
+
+/* --- CONFIGURACIÓN DE COLORES NEÓN (Bordes y Brillo) --- */
+
+/* 1. Rosa (Burgers) */
+.neon-pink { border: 2px solid #ff0055; box-shadow: 0 0 10px rgba(255, 0, 85, 0.3); }
+.neon-pink .category-icon { filter: drop-shadow(0 0 5px #ff0055); }
+.neon-pink:hover { box-shadow: 0 0 20px #ff0055; transform: translateY(-5px); }
+
+/* 2. Amarillo (Fries) */
+.neon-yellow { border: 2px solid #ffcc00; box-shadow: 0 0 10px rgba(255, 204, 0, 0.3); }
+.neon-yellow .category-icon { filter: drop-shadow(0 0 5px #ffcc00); }
+.neon-yellow:hover { box-shadow: 0 0 20px #ffcc00; transform: translateY(-5px); }
+
+/* 3. Naranja (Pizza) */
+.neon-orange { border: 2px solid #ff6600; box-shadow: 0 0 10px rgba(255, 102, 0, 0.3); }
+.neon-orange .category-icon { filter: drop-shadow(0 0 5px #ff6600); }
+.neon-orange:hover { box-shadow: 0 0 20px #ff6600; transform: translateY(-5px); }
+
+/* 4. Verde (Drinks) */
+.neon-green { border: 2px solid #00ff66; box-shadow: 0 0 10px rgba(0, 255, 102, 0.3); }
+.neon-green .category-icon { filter: drop-shadow(0 0 5px #00ff66); }
+.neon-green:hover { box-shadow: 0 0 20px #00ff66; transform: translateY(-5px); }
+
+/* 5. Dorado/Café (Chicken) */
+.neon-gold { border: 2px solid #ffaa00; box-shadow: 0 0 10px rgba(255, 170, 0, 0.3); }
+.neon-gold .category-icon { filter: drop-shadow(0 0 5px #ffaa00); }
+.neon-gold:hover { box-shadow: 0 0 20px #ffaa00; transform: translateY(-5px); }
+
+/* 6. Magenta (Desserts) */
+.neon-magenta { border: 2px solid #ff00ff; box-shadow: 0 0 10px rgba(255, 0, 255, 0.3); }
+.neon-magenta .category-icon { filter: drop-shadow(0 0 5px #ff00ff); }
+.neon-magenta:hover { box-shadow: 0 0 20px #ff00ff; transform: translateY(-5px); }
+/* --- CONTENEDOR GENERAL --- */
+.products-section {
+  background-color: #000;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  font-family: 'Arial', sans-serif;
+}
+
+/* --- TÍTULO "POPULAR ITEMS" --- */
+.section-title-container {
+  text-align: center;
+  margin-bottom: 40px;
+  position: relative;
+}
+
+.section-title {
+  color: #ff0055;
+  font-size: 28px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  display: inline-block;
+  text-shadow: 0 0 10px #ff0055;
+  margin: 0;
+}
+
+/* Líneas verdes decorativas a los lados del título */
+.section-title-container::before,
+.section-title-container::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 80px;
+  height: 3px;
+  background-color: #00ff66;
+  box-shadow: 0 0 8px #00ff66;
+}
+.section-title-container::before { left: 25%; }
+.section-title-container::after { right: 25%; }
+
+/* --- LA CUADRÍCULA (GRID) --- */
+.products-grid {
+  display: grid;
+  /* Crea 4 columnas iguales si hay espacio, si no, las reduce automáticamente */
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 25px;
+}
+
+/* --- TARJETA DE PRODUCTO --- */
+.product-card {
+  background-color: #050505; /* Fondo negro suave */
+  border: 1px solid #1a1a1a;
+  border-radius: 15px;
+  padding: 20px;
+  text-align: center;
+  position: relative;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+/* Efecto cuando pasas el mouse por encima de la tarjeta */
+.product-card:hover {
+  transform: translateY(-5px);
+  border-color: #ff0055;
+  box-shadow: 0 0 15px rgba(255, 0, 85, 0.2);
+}
+
+/* Etiqueta verde "Best Seller" */
+.badge-best-seller {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background-color: transparent;
+  color: #00ff66;
+  border: 1px solid #00ff66;
+  font-size: 11px;
+  font-weight: bold;
+  padding: 3px 8px;
+  border-radius: 4px;
+  box-shadow: 0 0 5px #00ff66;
+}
+
+/* Contenedor de la foto para recortarla bonito */
+.product-image-box {
+  width: 100%;
+  height: 150px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 15px;
+  margin-bottom: 15px;
+}
+
+.product-image-box img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+/* Nombre del producto */
+.product-name {
+  color: #fff;
+  font-size: 18px;
+  margin: 10px 0 5px 0;
+}
+
+/* Precio en verde neón */
+.product-price {
+  color: #00ff66;
+  font-size: 16px;
+  font-weight: bold;
+  margin: 0 0 15px 0;
+  text-shadow: 0 0 5px rgba(0, 255, 102, 0.5);
+}
+
+/* --- BOTÓN ADD TO CART --- */
+.btn-add-cart {
+  background-color: transparent;
+  color: #fff;
+  border: 1px solid #ff0055;
+  border-radius: 20px;
+  padding: 8px 20px;
+  width: 100%;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  box-shadow: 0 0 8px rgba(255, 0, 85, 0.3);
+  transition: all 0.2s ease;
+}
+
+.btn-add-cart:hover {
+  background-color: #ff0055;
+  box-shadow: 0 0 15px #ff0055;
+}
+
+.cart-btn-icon {
+  font-size: 16px;
+}
+
+/* Ajuste de líneas decorativas en pantallas medianas */
+@media (max-width: 900px) {
+  .section-title-container::before { left: 10%; }
+  .section-title-container::after { right: 10%; }
+}
+@media (max-width: 600px) {
+  .section-title-container::before, .section-title-container::after { display: none; }
+}
+/* Contenedor para centrar el botón en la pantalla */
+.full-menu-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  margin-top: 45px; /* Espacio separado de las tarjetas de arriba */
+  margin-bottom: 20px;
+  background-color: #000; /* Mantiene el fondo negro */
+}
+
+/* Estilo del Botón "View Full Menu" */
+.btn-full-menu {
+  color: #fff;
+  text-decoration: none;
+  font-family: 'Arial', sans-serif;
+  font-size: 14px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-transform: capitalize; /* Deja la primera letra de cada palabra en mayúscula */
+  
+  /* Borde delgado y estilizado color amarillo/oro neón */
+  border: 1px solid #ffcc00;
+  border-radius: 6px; /* Bordes ligeramente redondeados como en la imagen */
+  padding: 10px 45px; /* Bastante espacio a los lados para que quede alargado */
+  
+  /* Resplandor neón sutil */
+  box-shadow: 0 0 10px rgba(255, 204, 0, 0.3), inset 0 0 4px rgba(255, 204, 0, 0.2);
+  transition: all 0.3s ease;
+}
+
+/* Efecto interactivo al pasar el mouse (Hover) */
+.btn-full-menu:hover {
+  background-color: #ffcc00;
+  color: #000; /* El texto cambia a negro para contrastar con el fondo amarillo */
+  box-shadow: 0 0 20px #ffcc00, 0 0 30px #ffcc00;
+  font-weight: bold;
+  cursor: pointer;
+}
+/* --- CONTENEDOR GENERAL DEL FOOTER --- */
+.main-footer {
+  background-color: #000; /* Fondo negro absoluto */
+  border-top: 1px solid #1a1a1a; /* Línea sutil de separación superior */
+  padding: 60px 20px 20px 20px;
+  font-family: 'Arial', sans-serif;
+  color: #a0a0a0; /* Texto secundario en gris suave */
+}
+
+/* Contenedor que distribuye las 4 columnas */
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 30px;
+}
+
+/* Estilo base para cada columna */
+.footer-column {
+  flex: 1;
+  min-width: 220px; /* Evita que se aplasten en pantallas medianas */
+}
+
+/* --- DISEÑO DEL LOGO EN EL FOOTER --- */
+.footer-logo-box {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.footer-logo {
+  text-align: center;
+  display: inline-block;
+}
+
+.logo-top {
+  color: #ff0055;
+  font-size: 20px;
+  font-style: italic;
+  font-weight: bold;
+  text-shadow: 0 0 8px #ff0055;
+  display: block;
+}
+
+.logo-burger-icon {
+  font-size: 35px;
+  margin: 5px 0;
+  filter: drop-shadow(0 0 5px #00ff66);
+}
+
+.logo-brand {
+  color: #00ff66;
+  font-size: 14px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  text-shadow: 0 0 8px #00ff66;
+  display: block;
+}
+
+/* --- ESTILOS DE LISTAS Y TEXTOS --- */
+.footer-column h3 {
+  color: #fff; /* Títulos en blanco */
+  font-size: 18px;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-column ul li {
+  margin-bottom: 12px;
+}
+
+/* Enlaces con efecto hover */
+.footer-column ul li a {
+  color: #a0a0a0;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer-column ul li a:hover {
+  color: #ff0055; /* Enciende en rosa al pasar el mouse */
+}
+
+/* Datos de contacto */
+.contact-info li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #a0a0a0;
+}
+
+.contact-info .icon {
+  color: #00ff66; /* Iconos de contacto en verde neón */
+}
+
+/* --- REDES SOCIALES --- */
+.footer-socials {
+  margin-top: 25px;
+}
+
+.footer-socials h4 {
+  color: #fff;
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.social-icons {
+  display: flex;
+  gap: 12px;
+}
+
+/* Botones circulares de redes sociales */
+.social-btn {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  border: 1px solid #1a1a1a;
+  background-color: #050505;
+  color: #fff;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+/* Efecto neón individual para cada red social al pasar el mouse */
+.facebook:hover { border-color: #00ff66; box-shadow: 0 0 10px #00ff66; color: #00ff66; }
+.instagram:hover { border-color: #ff0055; box-shadow: 0 0 10px #ff0055; color: #ff0055; }
+.twitter:hover { border-color: #00ff66; box-shadow: 0 0 10px #00ff66; color: #00ff66; }
+.whatsapp:hover { border-color: #ff0055; box-shadow: 0 0 10px #ff0055; color: #ff0055; }
+
+/* --- BARRA INFERIOR DE CRÉDITOS --- */
+.footer-bottom {
+  text-align: center;
+  margin-top: 50px;
+  padding-top: 20px;
+  border-top: 1px solid #111;
+  font-size: 13px;
+}
+
+/* --- RESPONSIVO PARA CELULARES --- */
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+  }
+  .contact-info li {
+    justify-content: center;
+  }
+  .social-icons {
+    justify-content: center;
+  }
+  .footer-logo-box {
+    margin-bottom: 20px;
+  }
+}
