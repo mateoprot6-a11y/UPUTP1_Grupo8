@@ -3,196 +3,72 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Capitan Hamburguesa</title>
-    <link rel="stylesheet" href="style.css">
-    <!-- Mateo se encargo de la estructura y estilos, Milagros le encargo los colores a Mateo-->
+    <title>CAPITAN BURGER</title>
+    <!--Milagros con ayuda de Mateo se encargaron de acomodar todo el diseño del sitio, y de poner las imagenes -->
+    <link rel="stylesheet" href="style.css"> 
 </head>
+ <!--Mateo se encargo de acomodar el header, y el titulo -->
 <body>
-  <!-- Braian se encargo del titulo y el logo-->
-    <img src="img/Gemini_Generated_Image_gqb5tsgqb5tsgqb56.png" alt="Logo de Capitan Hamburguesa" width="150px">
-    <h2>Bienvenido a Capitan Hamburguesa</h2>
-    <nav class="navbar">
-            <a href="index.html">Inicio</a></li>
-            <a href="">Menú</a></li>
-            <a href="">Contacto</a></li>
-             <div class="header-right">
-  <a href="#order" class="btn-order">Ordene ahora</a>
-  <div class="cart-container">
-    <span class="cart-icon">🛒</span>
-    <span class="cart-badge">0</span>
-    </div>
-    </nav>  
-<!-- Milena se puso el eslogan y el "Abierto 24/7" --> 
-<section class="hero-section">
-  <div class="hero-content">
-    <p class="hero-subtitle">Estamos</p>
-    <h1 class="hero-title">ABIERTOS 24/7</h1>
-    <h3 class="hero-tagline">Comida fresca y rápida entregada en su puerta</h3>
-    <p class="hero-description">
-      ¿Tienes antojo de algo delicioso? ¡Te tenemos cubierto! 
-      Comida caliente, fresca y sabrosa cuando quieras.
-    </p>
-    
-    <div class="hero-buttons">
-      <a href="#order" class="btn-primary">Ordene ahora</a>
-      <a href="#menu" class="btn-secondary">
-        <span class="play-icon">▶</span> Ver Menú
-      </a>
-    </div>
-  </div>
-<!-- Mateo se ecargo de acomodar la imagen de la hamburguesa con su fondo neón -->
-  <div class="hero-image-container">
-    <div class="neon-circle-bg"></div>
-    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?q=80&w=600&auto=format&fit=crop" alt="Hamburguesa Capitán" class="hero-burger-img">
-  </div>
-</section>  
-<!-- Milagros se encargo de la seccion del hero-->
-<section class="categories-container">
-  <div class="category-card neon-pink">
-    <span class="category-icon">🍔</span>
-    <span class="category-name">Hamburguesas</span>
-  </div>
-
-  <div class="category-card neon-yellow">
-    <span class="category-icon">🍟</span>
-    <span class="category-name">PapasFritas</span>
-  </div>
-
-  <div class="category-card neon-orange">
-    <span class="category-icon">🍕</span>
-    <span class="category-name">Pizza</span>
-  </div>
-
-  <div class="category-card neon-green">
-    <span class="category-icon">🥤</span>
-    <span class="category-name">Bebidas</span>
-  </div>
-
-  <div class="category-card neon-gold">
-    <span class="category-icon">🍗</span>
-    <span class="category-name">Pollo</span>
-  </div>
-
-  <div class="category-card neon-magenta">
-    <span class="category-icon">🧁</span>
-    <span class="category-name">Postres</span>
-  </div>
-</section>
-<!-- Milena se encargo de la seccion de productos, con sus respectivas imagenes, nombres, precios y botones de agregar al carrito-->
-<section class="products-section">
-  <div class="section-title-container">
-    <h2 class="section-title">Artículos populares</h2>
-  </div>
-
-  <div class="products-grid">
-    
-    <div class="product-card">
-      <span class="badge-best-seller">Recomendado</span>
-      <div class="product-image-box">
-        <img src="img/chicken-zinger-burger.webp" alt="Zinger Burger">
-      </div>
-      <h3 class="product-name">Zinger Burger</h3>
-      <p class="product-price">Arg. 10.500</p>
-      <button class="btn-add-cart">
-        <span class="cart-btn-icon">🛒</span> Agregar al Carrito
-      </button>
-    </div>
-
-    <div class="product-card">
-      <span class="badge-best-seller">Recomendado</span>
-      <div class="product-image-box">
-        <img src="img/170183-chicken-alfredo-pizza-Cheri-4x3-1-1deba0dc8bac430c901da80580398fbf.webp" alt="Chicken Pizza">
-      </div>
-      <h3 class="product-name">Chicken Pizza</h3>
-      <p class="product-price">Arg. 8.500</p>
-      <button class="btn-add-cart">
-        <span class="cart-btn-icon">🛒</span> Agregar al Carrito
-      </button>
-    </div>
-
-    <div class="product-card">
-      <span class="badge-best-seller">Recomendado</span>
-      <div class="product-image-box">
-        <img src="img/hot-chicken-wings.webp" alt="Hot Wings">
-      </div>
-      <h3 class="product-name">Hot Wings</h3>
-      <p class="product-price">Arg. 4.500</p>
-      <button class="btn-add-cart">
-        <span class="cart-btn-icon">🛒</span> Agregar al Carrito
-      </button>
-    </div>
-
-    <div class="product-card">
-      <span class="badge-best-seller">Recomendado</span>
-      <div class="product-image-box">
-        <img src="img/two-homemade-burgers-with-beef-cheese-and-onion-marmalade-on-a-wooden-board-fast-food-concept-american-food-photo.webp" alt="Beef Burger">
-      </div>
-      <h3 class="product-name">Beef Burger</h3>
-      <p class="product-price">Arg. 5.500</p>
-      <button class="btn-add-cart">
-        <span class="cart-btn-icon">🛒</span> Agregar al Carrito
-      </button>
-    </div>
-<!--Mateo se encargo de agregar el boton de ver menú completo-->
-  </div>
-</section>
-<div class="full-menu-container">
-  <a href="#complete-menu" class="btn-full-menu">Ver menú completo</a>
-</div>
-<!-- Brain se encargo del footer, con sus respectivos enlaces, contactos y redes sociales.-->
-<footer class="main-footer">
-  <div class="footer-container">
-    <div class="footer-column footer-logo-box">
-      <div class="footer-logo">
-      <img src="img/Gemini_Generated_Image_gqb5tsgqb5tsgqb56.png" alt="Logo de Capitan Hamburguesa" width="130px">
-      </div>
-    </div>
-
-    <div class="footer-column">
-      <h3>Enlaces rápidos</h3>
-      <ul>
-        <li><a href="index.html">Inicio</a></li>
-        <li><a href="#menu">Menu</a></li>
-        <li><a href="#about">About Us</a></li>
-        <li><a href="#contact">Contactos</a></li>
-      </ul>
-    </div>
-
-    <div class="footer-column">
-      <h3>Categorías</h3>
-      <ul>
-        <li><a href="#burgers">Hamburguesas</a></li>
-        <li><a href="#pizza">Pizza</a></li>
-        <li><a href="#chicken">Pollo</a></li>
-        <li><a href="#drinks">Bebidas</a></li>
-         <li><a href="#drinks">Postres</a></li>
-      </ul>
-    </div>
-
-    <div class="footer-column">
-      <h3>Contactanos</h3>
-      <ul class="contact-info">
-        <li><span class="icon">📞</span> +54 381 369-0551</li>
-        <li><span class="icon">✉️</span> capitanhamburguesa0info@hotmail.com</li>
-        <li><span class="icon">📍</span> Tucumán, Argentina</li>
-      </ul>
-      
-      <div class="footer-socials">
-        <h4>Siguenos</h4>
-        <div class="social-icons">
-          <a href="#" class="social-btn facebook">f</a>
-          <a href="#" class="social-btn instagram">📸</a>
-          <a href="#" class="social-btn twitter">🕊️</a>
-          <a href="#" class="social-btn whatsapp">💬</a>
-        </div>
-      </div>
-    </div>
-
-  </div>
-
-  <div class="footer-bottom">
-    <p>&copy; 2026 Capitán Hamburguesa. Reservados todos los derechos.</p>
-  </div>
-</footer>
+   <header>
+        <h1>CAPITAN BURGER</h1>
+         <img src="img/Gemini_Generated_Image_gqb5tsgqb5tsgqb56.png" alt="Logo de Capitan Hamburguesa" width="150px">
+         <Br>
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#menu">Menú</a>
+            <a href="#info">Info</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+    <br>
+ <section id="inicio">
+        <h2>Bienvenidos a Capitan Burger</h2>
+        <p>¿Se te antoja algo? ¡Te tenenemos cubierto!</p>
+        <p>Comidas calientes,frescas y saborosas cuando quieras.</p>
+    </section>
+        <nav>
+            <a href="#Comidas">Comidas</a>
+            <a href="#Bebidas">Bebidas</a>
+        </nav>
+<!-- Milena se encargo de poner el apartado del menu, el cual se encuentra debajo del inicio -->
+    <section id="menu">
+        <h2>Menú</h2>
+        <h4>Comidas</h4>
+    </section>    
+    <section id="Comidas">    
+         <article>
+          <img src="img/chicken-zinger-burger.webp" alt="Hamburguesa" width="300px">
+          <h3>Zinger Burger - $8.500</h3>
+          <img src="img/hot-chicken-wings.webp" alt="Hamburguesa" width="300px">
+          <h3>Hot Wings - $7.600</h3>
+            <img src="img/170183-chicken-alfredo-pizza-Cheri-4x3-1-1deba0dc8bac430c901da80580398fbf.webp" alt="Hamburguesa" width="300px">
+          <h3>Chicken Alfredo Pizza - $13.300</h3>
+            <img src="img/two-homemade-burgers-with-beef-cheese-and-onion-marmalade-on-a-wooden-board-fast-food-concept-american-food-photo.webp" alt="Hamburguesa" width="300px">
+          <h3>Beef Burger - $9.600</h3>
+    </section>      
+    <section id="Bebidas">  
+          <h4>Bebidas</h4>  
+         <article>
+          <img src="https://imgs.search.brave.com/BKy79X1m0r3Rdp4o9jzXTVTahFsDTIznHRHhuYydT2c/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9hbGZh/bmVhLmNvbS5hci93/cC1jb250ZW50L3Vw/bG9hZHMvMjAyMC8w/OS9BbHRhLU1pcmlu/ZGEtTWFuemFuYS0z/LUwtMzAweDMwMC53/ZWJw" alt="Hamburguesa" width="300px">
+          <h3>Mirinda 2L - $3.000</h3>
+          <img src="https://imgs.search.brave.com/rDPMECDoK0OUYbi-Hux2zLOHKdJ9uuSuqeLasBKWLdw/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly90NC5m/dGNkbi5uZXQvanBn/LzA5LzQ1Lzk0LzQ5/LzM2MF9GXzk0NTk0/NDkzN19DVjF4ZjNY/NXlyZmhyUFVLcXdx/VzJQajY4dWhIdTZC/eC5qcGc" alt="Hamburguesa" width="300px">
+          <h3>Pepsi 2,5L - $3.000</h3>
+            <img src="https://imgs.search.brave.com/vJEQ6PXhTXaKEWsBhexGa8HcowJzER6Mg17h-Uhl6B0/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/ZnJ1dG9zZWNvc3Bl/a2FzLmNvbS93cC1j/b250ZW50L3VwbG9h/ZHMvMjAyNC8xMC8z/OC5Db2NhLUNvbGEt/MkwtMS5qcGc" alt="Hamburguesa" width="300px">
+          <h3>Coca Cola 2L - $3.400</h3>
+            <img src="https://imgs.search.brave.com/eHsRdUudZ95WUjVETziUIcUWtRi1Jd-RB0oTEmqFgSM/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pMC53/cC5jb20vd3d3LnNh/bmNoZXotZ2Fycmlk/by5jb20vd3AtY29u/dGVudC91cGxvYWRz/LzIwMjAvMDYvQWdy/ZWdhci11bi1zdWJ0/JUMzJUFEdHVsby0x/Ny5wbmc_Zml0PTUw/MCw1MDAmc3NsPTE" alt="Hamburguesa" width="300px">
+          <h3>Sprite 2L- $2.600</h3>
+    </section>
+ <!-- Braian se encargo de poner el apartado de info y contacto, el cual se encuentra debajo del menu -->
+    <aside id="info">
+      <h4>Delivery Express</h4>
+     <img src="img/WhatsApp Image 2026-05-21 at 9.31.29 PM.jpeg" alt="Delivery" width="300px">
+        <p>Abierto 24/7 (Todos los días, toda la noche)</p>
+        <p></p>
+    </aside>
+    <footer id="contacto">
+        <p>Telefono: 300 123 45 67</p>
+        <p>Email: CapitanaTuServicio@hotmail.com</p>
+        <p>Dirección: Calle Falsa 123, Tucumán,Capital.</p>
+    </footer>
 </body>
 </html>
